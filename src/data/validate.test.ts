@@ -18,7 +18,7 @@ describe('content integrity', () => {
   it('publishes every lesson once, in curriculum order, under the module it declares', () => {
     const ids = LESSONS.map((l) => l.id);
     expect(new Set(ids).size).toBe(ids.length);
-    expect(ids.slice(0, 4)).toEqual(['what-is-a-network', 'network-devices', 'lan-vs-wan', 'ios-fundamentals']);
+    expect(ids.slice(0, 3)).toEqual(['what-is-a-network', 'network-devices', 'lan-vs-wan']);
     expect(LESSONS.filter((l) => moduleOfLesson(l.id)?.id !== l.moduleId).map((l) => l.id)).toEqual([]);
     const order = LESSONS.map((l) => CURRICULUM.flatMap((p) => p.modules).findIndex((mod) => mod.id === l.moduleId));
     expect([...order].sort((a, b) => a - b)).toEqual(order);

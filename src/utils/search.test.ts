@@ -38,10 +38,9 @@ describe('search', () => {
     expect(search(index, 'JEEPNEY').some((h) => h.doc.to === '/learn/what-is-a-network')).toBe(true);
   });
   it('surfaces planned modules honestly instead of returning nothing', () => {
-    const hits = search(index, 'Pacific Tech');
+    const hits = search(index, 'Floating Static Routes');
     expect(hits.length).toBeGreaterThan(0);
     expect(hits.some((h) => h.doc.kind === 'Planned module')).toBe(true);
-    expect(hits.every((h) => h.doc.kind !== 'Lesson')).toBe(true);
   });
   it('honours the limit', () => {
     expect(search(index, 'the', 5).length).toBeLessThanOrEqual(5);

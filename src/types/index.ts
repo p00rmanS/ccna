@@ -78,7 +78,9 @@ export type DiagramId =
   | 'virt-stack'
   | 'ai-ops-loop'
   | 'network-tiers'
-  | 'troubleshoot-ladder';
+  | 'troubleshoot-ladder'
+  | 'capstone-topology'
+  | 'study-plan';
 
 export type InteractiveId =
   | 'guess-device'

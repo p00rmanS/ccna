@@ -1554,6 +1554,42 @@ function TroubleshootLadder() {
   );
 }
 
+function CapstoneTopology() {
+  return (
+    <Svg viewBox="0 0 720 300" title="Pacific Tech Solutions capstone topology" desc="An ISP router connects to R1, the head office edge router. R1 connects to branch router R2 and, over a trunk, to switch SW1, which trunks to SW2. VLANs 10 Staff, 20 Guest and 99 Management are used at head office and the branch LAN sits behind R2.">
+      <Node x={20} y={20} w={130} h={46} label="ISP" sub="203.0.113.1" kind="danger" />
+      <Node x={220} y={20} w={150} h={46} label="R1 (edge)" sub="NAT, DHCP, OSPF" kind="mid" />
+      <Node x={470} y={20} w={150} h={46} label="R2 (branch)" sub="OSPF" kind="mid" />
+      <Node x={220} y={130} w={150} h={46} label="SW1" sub="trunk, VLAN 99" kind="end" />
+      <Node x={220} y={226} w={150} h={46} label="SW2" sub="access ports" kind="end" />
+      <Node x={470} y={130} w={150} h={46} label="Branch LAN" sub="192.168.30.0/24" kind="ok" />
+      <Link x1={150} y1={43} x2={220} y2={43} />
+      <Link x1={370} y1={43} x2={470} y2={43} />
+      <Link x1={295} y1={66} x2={295} y2={130} />
+      <Link x1={295} y1={176} x2={295} y2={226} />
+      <Link x1={545} y1={66} x2={545} y2={130} />
+      <text className="d-sub" x={20} y={150}>VLAN 10 Staff 192.168.10.0/24</text>
+      <text className="d-sub" x={20} y={174}>VLAN 20 Guest 192.168.20.0/24</text>
+      <text className="d-sub" x={20} y={198}>VLAN 99 Mgmt 192.168.99.0/24</text>
+      <text className="d-sub" x={20} y={290}>Kumpanyang kathang-isip para sa pagsasanay</text>
+    </Svg>
+  );
+}
+
+function StudyPlan() {
+  const D = [['D-7', 'Network Fundamentals'], ['D-6', 'Network Access'], ['D-5', 'IP Connectivity'], ['D-4', 'IP Services'], ['D-3', 'Security, Automation'], ['D-2', 'Timed exam + weak topics'], ['D-1', 'Magaan na review, tulog']] as const;
+  return (
+    <Svg viewBox="0 0 720 270" title="Seven day review plan" desc="Seven days before the exam review one domain a day, then take a timed practice exam and fix weak topics, and spend the last day on light review and rest.">
+      {D.map(([d, t], i) => (
+        <g key={d}>
+          <Node x={i < 4 ? 20 : 370} y={14 + (i % 4) * 62} w={80} h={46} label={d} kind={i >= 5 ? 'warn' : 'mid'} />
+          <text className="d-sub" x={i < 4 ? 114 : 464} y={42 + (i % 4) * 62}>{t}</text>
+        </g>
+      ))}
+    </Svg>
+  );
+}
+
 function WlanChannels() {
   return (
     <Svg viewBox="0 0 720 260" title="2.4 GHz non-overlapping channels and band comparison" desc="In the 2.4 GHz band, channels 1, 6 and 11 do not overlap. The 2.4 GHz band has longer range but more interference; 5 GHz is faster and cleaner with shorter range.">
@@ -1654,6 +1690,8 @@ const DIAGRAMS: Record<DiagramId, () => ReactNode> = {
   'ai-ops-loop': AiOpsLoop,
   'network-tiers': NetworkTiers,
   'troubleshoot-ladder': TroubleshootLadder,
+  'capstone-topology': CapstoneTopology,
+  'study-plan': StudyPlan,
 };
 
 export function DiagramView({ id, caption }: { id: DiagramId; caption: string }) {

@@ -46,6 +46,10 @@ import * as longestPrefixMatch from './lessons/longest-prefix-match';
 import * as basicSwitchConfig from './lessons/basic-switch-config';
 import * as troubleshootingMethod from './lessons/troubleshooting-method';
 import * as troubleshootingScenarios from './lessons/troubleshooting-scenarios';
+import * as packetTracerBootcamp from './lessons/packet-tracer-bootcamp';
+import * as vlanLab from './lessons/vlan-lab';
+import * as capstonePacificTech from './lessons/capstone-pacific-tech';
+import * as examReadiness from './lessons/exam-readiness';
 import * as subnettingDeepDive from './lessons/subnetting-deep-dive';
 import * as ipv6Fundamentals from './lessons/ipv6-fundamentals';
 import * as ipv6AddressTypes from './lessons/ipv6-address-types';
@@ -120,6 +124,7 @@ const BUNDLES: LessonBundle[] = [
   dhcpDnsDeepDive, l2SecurityDeepDive, etherchannelDeepDive, hsrpDeepDive, mgmtProtocolsDeepDive, wlcGuiConfig,
   networkArchitectures, networkComponentsDeepDive, deviceManagementAccess,
   longestPrefixMatch, basicSwitchConfig, troubleshootingMethod, troubleshootingScenarios,
+  packetTracerBootcamp, vlanLab, capstonePacificTech, examReadiness,
 ];
 
 const ALL_QUESTIONS = BUNDLES.flatMap((b) => b.questions);

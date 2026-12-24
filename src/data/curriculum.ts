@@ -16,7 +16,7 @@ export const CURRICULUM: PhaseOutline[] = [
         lessonIds: ['what-is-a-network', 'network-devices', 'lan-vs-wan'], topics: [],
       },
       {
-        id: '0.2', title: 'Packet Tracer Bootcamp', domain: 'foundation', lessonIds: [],
+        id: '0.2', title: 'Packet Tracer Bootcamp', domain: 'foundation', lessonIds: ['packet-tracer-bootcamp'],
         topics: ['Installing Packet Tracer', 'Interface and devices', 'Cabling', 'Realtime vs Simulation mode', 'PDU tool', 'Saving .pkt files'],
       },
       {
@@ -57,7 +57,7 @@ export const CURRICULUM: PhaseOutline[] = [
     modules: [
       { id: '2.1', title: 'Basic Switch Configuration', domain: 'D2', lessonIds: ['basic-switch-config'], topics: ['Hostname, passwords, console, VTY', 'Management IP and gateway'] },
       { id: '2.2', title: 'VLAN Fundamentals', domain: 'D2', lessonIds: ['vlans'], topics: ['Access ports', 'Broadcast domains', 'show vlan brief'] },
-      { id: '2.3', title: 'VLAN Lab', domain: 'D2', lessonIds: [], topics: ['Prove VLAN separation'] },
+      { id: '2.3', title: 'VLAN Lab', domain: 'D2', lessonIds: ['vlan-lab'], topics: ['Prove VLAN separation'] },
       { id: '2.4', title: 'Trunking', domain: 'D2', lessonIds: ['trunking', 'vlan-trunk-deep-dive'], topics: ['802.1Q', 'Native VLAN', 'Allowed VLANs'] },
       { id: '2.5', title: 'Inter-VLAN Routing', domain: 'D2', lessonIds: ['inter-vlan-routing'], topics: ['Router-on-a-stick', 'Layer 3 switch SVIs'] },
       { id: '2.6', title: 'Why STP Exists', domain: 'D2', lessonIds: ['why-stp'], topics: ['Loops, broadcast storms, MAC instability'] },
@@ -83,7 +83,7 @@ export const CURRICULUM: PhaseOutline[] = [
       { id: '3.3', title: 'Longest Prefix Match', domain: 'D3', lessonIds: ['longest-prefix-match'], topics: ['Interactive route-selection exercises'] },
       { id: '3.4', title: 'IPv4 Static Routes', domain: 'D3', lessonIds: ['static-routes'], topics: ['Next-hop, exit-interface, fully specified'] },
       { id: '3.5', title: 'Default Routes', domain: 'D3', lessonIds: ['default-routes'], topics: ['Gateway of last resort'] },
-      { id: '3.6', title: 'Floating Static Routes', domain: 'D3', lessonIds: [], topics: ['Backup paths via administrative distance'] },
+      { id: '3.6', title: 'Floating Static Routes', domain: 'D3', lessonIds: [], note: 'Covered inside the IPv4 static route lesson (3.4) and IPv6 static routing (3.7).', topics: ['Backup paths via administrative distance'] },
       { id: '3.7', title: 'IPv6 Static Routing', domain: 'D3', lessonIds: ['ipv6-static-routing'], topics: ['ipv6 route'] },
       { id: '3.8', title: 'Dynamic Routing', domain: 'D3', lessonIds: ['dynamic-routing'], topics: ['Static vs dynamic', 'Link-state vs distance-vector'] },
       { id: '3.9', title: 'OSPF Fundamentals', domain: 'D3', lessonIds: ['ospf-fundamentals'], topics: ['Router ID', 'Hello, LSDB, SPF, cost, areas'] },
@@ -139,9 +139,9 @@ export const CURRICULUM: PhaseOutline[] = [
     modules: [
       { id: '6.1', title: 'Why Network Automation', domain: 'D6', lessonIds: ['network-automation'], topics: ['3 vs 3,000 switches'] },
       { id: '6.2', title: 'Controller-Based Networking', domain: 'D6', lessonIds: ['controller-sdn'], topics: ['Control, data and management planes', 'Northbound and southbound APIs'] },
-      { id: '6.3', title: 'SDN', domain: 'D6', lessonIds: [], topics: ['Underlay, overlay, fabric'] },
+      { id: '6.3', title: 'SDN', domain: 'D6', lessonIds: [], note: 'Covered in the Controller-Based Networking lesson (6.2).', topics: ['Underlay, overlay, fabric'] },
       { id: '6.4', title: 'REST APIs', domain: 'D6', lessonIds: ['rest-apis'], topics: ['HTTP verbs, CRUD, authentication'] },
-      { id: '6.5', title: 'HTTP Status Codes', domain: 'D6', lessonIds: [], topics: ['200, 201, 204, 400, 401, 403, 404, 500'] },
+      { id: '6.5', title: 'HTTP Status Codes', domain: 'D6', lessonIds: [], note: 'Covered in the REST APIs lesson (6.4).', topics: ['200, 201, 204, 400, 401, 403, 404, 500'] },
       { id: '6.6', title: 'JSON and XML', domain: 'D6', lessonIds: ['json-data'], topics: ['Objects, arrays, keys, values'] },
       { id: '6.7', title: 'Ansible and Terraform', domain: 'D6', lessonIds: ['ansible-terraform'], topics: ['Agentless automation', 'Infrastructure as code'] },
       { id: '6.8', title: 'AI and ML in Network Operations', domain: 'D6', lessonIds: ['ai-ml-network-ops'], topics: ['Predictive vs generative AI', 'Limits and verification'] },
@@ -154,8 +154,8 @@ export const CURRICULUM: PhaseOutline[] = [
     modules: [
       { id: '7.1', title: 'Troubleshooting Method and Toolbox', domain: 'practice', lessonIds: ['troubleshooting-method'], topics: ['Eight-step method', 'Every show command: normal vs broken output'] },
       { id: '7.2', title: 'Troubleshooting Scenarios', domain: 'practice', lessonIds: ['troubleshooting-scenarios'], topics: ['Gateway unreachable', 'VLANs cannot talk', 'OSPF neighbour missing', 'DHCP failing'] },
-      { id: '8.1', title: 'Hands-On Lab Track and Capstone', domain: 'practice', lessonIds: [], topics: ['Six lab levels', 'Pacific Tech Solutions capstone'] },
-      { id: '9.1', title: 'Exam Simulator and 7-Day Review', domain: 'practice', lessonIds: [], topics: ['Timed exams', 'Domain analytics', 'Weak-topic exams', 'Exam-day checklist'] },
+      { id: '8.1', title: 'Hands-On Lab Track and Capstone', domain: 'practice', lessonIds: ['capstone-pacific-tech'], topics: ['Six lab levels', 'Pacific Tech Solutions capstone'] },
+      { id: '9.1', title: 'Exam Simulator and 7-Day Review', domain: 'practice', lessonIds: ['exam-readiness'], topics: ['Timed exams', 'Domain analytics', 'Weak-topic exams', 'Exam-day checklist'] },
     ],
   },
 ];
