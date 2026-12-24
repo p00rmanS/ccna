@@ -18,6 +18,7 @@ const Progress = lazy(() => import('./pages/Progress'));
 const CliLab = lazy(() => import('./pages/CliLab'));
 const Exams = lazy(() => import('./pages/Exams'));
 const Search = lazy(() => import('./pages/Search'));
+const Path = lazy(() => import('./pages/Path'));
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
       <Routes>
         <Route element={<Shell />}>
           <Route index element={<Dashboard />} />
+          <Route path="path" element={<Path />} />
           <Route path="learn" element={<Learn />} />
           <Route path="learn/:lessonId" element={<LessonPage />} />
           <Route path="labs" element={<Labs />} />

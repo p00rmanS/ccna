@@ -7,16 +7,17 @@ import type { ThemeSetting } from '../../store/state';
 
 const NAV: Array<{ to: string; label: string; icon: string; end?: boolean }> = [
   { to: '/', label: 'Dashboard', icon: '00', end: true },
-  { to: '/learn', label: 'Learn', icon: '01' },
-  { to: '/labs', label: 'Labs', icon: '02' },
-  { to: '/cli', label: 'CLI practice', icon: '03' },
-  { to: '/subnetting', label: 'Subnetting', icon: '04' },
-  { to: '/flashcards', label: 'Flashcards', icon: '05' },
-  { to: '/quizzes', label: 'Quizzes', icon: '06' },
-  { to: '/exams', label: 'Practice exams', icon: '07' },
-  { to: '/commands', label: 'Commands', icon: '08' },
-  { to: '/notes', label: 'Notes', icon: '09' },
-  { to: '/progress', label: 'Progress', icon: '10' },
+  { to: '/path', label: 'Zero to Hero', icon: '01' },
+  { to: '/learn', label: 'Learn', icon: '02' },
+  { to: '/labs', label: 'Labs', icon: '03' },
+  { to: '/cli', label: 'CLI practice', icon: '04' },
+  { to: '/subnetting', label: 'Subnetting', icon: '05' },
+  { to: '/flashcards', label: 'Flashcards', icon: '06' },
+  { to: '/quizzes', label: 'Quizzes', icon: '07' },
+  { to: '/exams', label: 'Practice exams', icon: '08' },
+  { to: '/commands', label: 'Commands', icon: '09' },
+  { to: '/notes', label: 'Notes', icon: '10' },
+  { to: '/progress', label: 'Progress', icon: '11' },
 ];
 
 function applyTheme(theme: ThemeSetting) {

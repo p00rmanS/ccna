@@ -387,8 +387,8 @@ table.table { width: 100%; border-collapse: collapse; font-size: 0.94rem; }
 .module { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); padding: 16px 18px; }
 .module[data-status='planned'] { background: transparent; border-style: dashed; }
 .module-lessons { list-style: none; padding: 0; margin: 8px 0 0; }
-.module-lessons li a { display: flex; gap: 10px; align-items: center; padding: 6px 8px; border-radius: 8px; text-decoration: none; color: var(--text); }
-.module-lessons li a:hover { background: var(--surface-2); }
+.module-lessons li > a { display: flex; gap: 10px; align-items: center; padding: 6px 8px; border-radius: 8px; text-decoration: none; color: var(--text); }
+.module-lessons li > a:hover { background: var(--surface-2); }
 .check { width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--border-strong); display: inline-grid; place-items: center; flex: none; font-size: 0.7rem; color: transparent; }
 .check[data-done='true'] { background: var(--success); border-color: var(--success); color: #fff; }
 .topic-list { columns: 2; column-gap: 24px; font-size: 0.9rem; color: var(--muted); }
