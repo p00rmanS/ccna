@@ -1577,7 +1577,7 @@ function CapstoneTopology() {
 }
 
 function StudyPlan() {
-  const D = [['D-7', 'Network Fundamentals'], ['D-6', 'Network Access'], ['D-5', 'IP Connectivity'], ['D-4', 'IP Services'], ['D-3', 'Security, Automation'], ['D-2', 'Timed exam + weak topics'], ['D-1', 'Magaan na review, tulog']] as const;
+  const D = [['D-7', 'Infrastructure, Connectivity'], ['D-6', 'Switching, Network Access'], ['D-5', 'IP Routing'], ['D-4', 'Services, Security'], ['D-3', 'AI, Operations'], ['D-2', 'Timed exam + weak topics'], ['D-1', 'Magaan na review, tulog']] as const;
   return (
     <Svg viewBox="0 0 720 270" title="Seven day review plan" desc="Seven days before the exam review one domain a day, then take a timed practice exam and fix weak topics, and spend the last day on light review and rest.">
       {D.map(([d, t], i) => (

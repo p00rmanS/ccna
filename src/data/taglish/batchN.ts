@@ -239,11 +239,11 @@ const extra: Record<string, TaglishExtra> = {
   },
   'exam-readiness': {
     cards: [
-      'Fundamentals 20, Access 20, Connectivity 25, Services 10, Security 15, Automation 10.',
+      'Infrastructure 25, Switching 25, Routing 20, Services/Security 20, AI/Operations 10.',
       '120 minuto.',
       'Multiple choice, drag-and-drop at performance-based.',
       'Magaan na review at tulog; walang bagong topic.',
-      '2 Pebrero 2027; i-verify sa opisyal na site.',
+      '3 Pebrero 2027; i-verify sa opisyal na site.',
       'Alisin ang maling pagpipilian, piliin ang pinakamahusay at magpatuloy.',
     ],
     lab: {

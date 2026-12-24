@@ -32,9 +32,9 @@ describe('content integrity', () => {
     expect(previousLesson('tcpip-model')?.id).toBe('osi-model');
   });
 
-  it('uses the six official domains with weights that total 100', () => {
+  it('uses the five official v2.0 domains with weights that total 100', () => {
     expect(DOMAINS.map((d) => d.weight).reduce((a, b) => a + b, 0)).toBe(100);
-    expect(DOMAINS.map((d) => d.weight)).toEqual([20, 20, 25, 10, 15, 10]);
+    expect(DOMAINS.map((d) => d.weight)).toEqual([25, 25, 20, 20, 10]);
   });
 
   it('has unique module ids and never lists a lesson twice', () => {

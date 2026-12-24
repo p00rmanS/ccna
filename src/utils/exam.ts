@@ -16,7 +16,8 @@ export interface ExamPick {
 
 /** Chooses distinct questions. Returns fewer than `size` if the pool is smaller. */
 export function selectExamQuestions(all: readonly Question[], pick: ExamPick, rng: Rng = Math.random): Question[] {
-  let pool = all.filter((q) => (pick.lessonId ? q.lessonIds.includes(pick.lessonId) : true));
+  // Background topics are no longer on the blueprint, so only a lesson's own quiz includes them.
+  let pool = all.filter((q) => (pick.lessonId ? q.lessonIds.includes(pick.lessonId) : q.objective !== 'BG'));
   if (pick.focus) {
     const lessons = new Set(pick.focus.lessonIds);
     const missed = new Set(pick.focus.missedIds);

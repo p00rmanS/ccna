@@ -26,6 +26,7 @@ import { BATCH_K } from './batchK';
 import { BATCH_L } from './batchL';
 import { BATCH_M } from './batchM';
 import { BATCH_N } from './batchN';
+import { V2_BUNDLES } from '../v2lessons';
 
 /**
  * Taglish translations of the lesson content that is English by default. Entries are positional, in the order the
@@ -47,10 +48,10 @@ export interface TaglishExtra {
   wrong: Array<Record<number, string>>;
 }
 
-export const TAGLISH: Record<string, TaglishOverlay> = { ...PART1, ...PART2, ...PART3, ...PART4, ...PART5, ...PART6, ...BATCH_A.basic, ...BATCH_B.basic, ...BATCH_C.basic, ...BATCH_D.basic, ...BATCH_E.basic, ...BATCH_F.basic, ...BATCH_G.basic, ...BATCH_H.basic, ...BATCH_I.basic, ...BATCH_J.basic, ...BATCH_K.basic, ...BATCH_L.basic, ...BATCH_M.basic, ...BATCH_N.basic };
+export const TAGLISH: Record<string, TaglishOverlay> = { ...PART1, ...PART2, ...PART3, ...PART4, ...PART5, ...PART6, ...BATCH_A.basic, ...BATCH_B.basic, ...BATCH_C.basic, ...BATCH_D.basic, ...BATCH_E.basic, ...BATCH_F.basic, ...BATCH_G.basic, ...BATCH_H.basic, ...BATCH_I.basic, ...BATCH_J.basic, ...BATCH_K.basic, ...BATCH_L.basic, ...BATCH_M.basic, ...BATCH_N.basic, ...Object.fromEntries(V2_BUNDLES.map((b) => [b.lesson.id, b.overlay])) };
 
 /** Mismatches between the overlay and the lesson content; the data validation test requires this to be empty. */
-export const TAGLISH_EXTRA: Record<string, TaglishExtra> = { ...EXTRA1, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5, ...EXTRA6, ...EXTRA7, ...BATCH_A.extra, ...BATCH_B.extra, ...BATCH_C.extra, ...BATCH_D.extra, ...BATCH_E.extra, ...BATCH_F.extra, ...BATCH_G.extra, ...BATCH_H.extra, ...BATCH_I.extra, ...BATCH_J.extra, ...BATCH_K.extra, ...BATCH_L.extra, ...BATCH_M.extra, ...BATCH_N.extra };
+export const TAGLISH_EXTRA: Record<string, TaglishExtra> = { ...EXTRA1, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5, ...EXTRA6, ...EXTRA7, ...BATCH_A.extra, ...BATCH_B.extra, ...BATCH_C.extra, ...BATCH_D.extra, ...BATCH_E.extra, ...BATCH_F.extra, ...BATCH_G.extra, ...BATCH_H.extra, ...BATCH_I.extra, ...BATCH_J.extra, ...BATCH_K.extra, ...BATCH_L.extra, ...BATCH_M.extra, ...BATCH_N.extra, ...Object.fromEntries(V2_BUNDLES.map((b) => [b.lesson.id, b.extra])) };
 
 export const TAGLISH_PROBLEMS: string[] = [];
 

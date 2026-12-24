@@ -10,7 +10,7 @@ describe('selectExamQuestions', () => {
     expect(new Set(picked.map((q) => q.id)).size).toBe(30);
   });
   it('returns everything when asked for more than exist', () => {
-    expect(selectExamQuestions(QUESTIONS, { size: 9999 }, mulberry32(1))).toHaveLength(QUESTIONS.length);
+    expect(selectExamQuestions(QUESTIONS, { size: 9999 }, mulberry32(1))).toHaveLength(QUESTIONS.filter((q) => q.objective !== 'BG').length);
   });
   it('can be limited to one lesson', () => {
     const picked = selectExamQuestions(QUESTIONS, { size: 50, lessonId: 'vlsm' }, mulberry32(2));

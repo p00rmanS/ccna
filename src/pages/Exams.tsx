@@ -293,7 +293,7 @@ export default function Exams() {
               </table>
             </div>
           )}
-          <p className="small muted" style={{ marginTop: 10 }}>Practice-exam content grows with the course. Right now every question is from Network Fundamentals.</p>
+          <p className="small muted" style={{ marginTop: 10 }}>Practice-exam content grows with the course. Sections and weights follow CCNA v2.0.</p>
         </section>
       </div>
     </div>

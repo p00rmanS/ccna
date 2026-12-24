@@ -25,16 +25,16 @@ export const lesson: Lesson = {
     {
       type: 'explain',
       simple: [
-        'The CCNA 200-301 v1.1 exam lasts 120 minutes and includes multiple choice, drag-and-drop and performance-based questions. Domain weights tell you where to spend your revision time.',
+        'The CCNA 200-301 v2.0 exam lasts 120 minutes and includes multiple choice, drag-and-drop and performance-based questions. Domain weights tell you where to spend your revision time.',
         'Use the last week to take timed practice exams, fix weak topics and rest before the day.',
       ],
       taglish: [
-        'Ang CCNA 200-301 v1.1 ay **120 minuto** na may **multiple choice, drag-and-drop at performance-based** na tanong. Ang **domain weights** ang gabay kung saan ilalaan ang oras: **IP Connectivity 25%**, **Network Fundamentals 20%**, **Network Access 20%**, **Security 15%**, **IP Services 10%**, **Automation 10%**.',
+        'Ang CCNA 200-301 v2.0 ay **120 minuto** na may **multiple choice, drag-and-drop at performance-based** na tanong. Ang **weights** ang gabay: **Network Infrastructure and Connectivity 25%**, **Switching and Network Access 25%**, **IP Routing 20%**, **Network Services and Security 20%**, **AI, Network Operations and Management 10%**.',
         'Sa huling linggo: **timed practice exam**, **ayusin ang weak topics**, at **magpahinga** bago ang araw.',
-        '**Tandaan ang petsa**: ayon sa Cisco, ang huling araw ng v1.1 ay **2 Pebrero 2027** at **v2.0 mula 3 Pebrero 2027**. I-verify sa opisyal na site bago mag-book.',
+        '**Tandaan ang petsa**: ayon sa Cisco, ang unang araw ng v2.0 ay **3 Pebrero 2027**. I-verify sa opisyal na site bago mag-book.',
       ],
       technical: [
-        'Cisco publishes domain weights for v1.1: Network Fundamentals 20%, Network Access 20%, IP Connectivity 25%, IP Services 10%, Security Fundamentals 15%, Automation and Programmability 10%. Cisco does not publish a fixed question count or passing score, so plan around time, not a target number of questions.',
+        'Cisco publishes section weights for v2.0: Network Infrastructure and Connectivity 25%, Switching and Network Access 25%, IP Routing 20%, Network Services and Security 20%, AI, Network Operations and Management 10%. Cisco does not publish a fixed question count or passing score, so plan around time, not a target number of questions.',
         'The question types include multiple choice, drag-and-drop and performance-based tasks. Read Cisco’s exam tutorial in advance for the exact interface rules, including whether you can return to earlier questions. Verify the current version and booking rules on Cisco’s official pages.',
       ],
     },
@@ -59,8 +59,8 @@ export const lesson: Lesson = {
         'Sa tanong: basahin, **alisin ang halatang mali**, piliin, magpatuloy.',
       ],
       test: {
-        question: 'Anong domain ang may pinakamalaking timbang sa v1.1 at ilang porsiyento?',
-        answer: 'IP Connectivity, 25%.',
+        question: 'Aling mga section ang may pinakamalaking timbang sa v2.0?',
+        answer: 'Network Infrastructure and Connectivity, at Switching and Network Access: tig-25%.',
       },
     },
     {
@@ -234,11 +234,11 @@ export const questions: Question[] = [
 
 export const flashcards: Flashcard[] = [
   { id: `${ID}-hook`, lessonId: ID, domain: 'D1', category: 'concept', front: 'Pro tip: TWR?', back: 'Timed exam → Weak topics → Rest. Eliminate muna ang mali.' },
-  { id: `${ID}-f1`, lessonId: ID, domain: 'D1', category: 'concept', front: 'v1.1 domain weights?', back: 'Fundamentals 20, Access 20, Connectivity 25, Services 10, Security 15, Automation 10.' },
+  { id: `${ID}-f1`, lessonId: ID, domain: 'D1', category: 'concept', front: 'v2.0 section weights?', back: 'Infrastructure 25, Switching 25, Routing 20, Services/Security 20, AI/Operations 10.' },
   { id: `${ID}-f2`, lessonId: ID, domain: 'D1', category: 'concept', front: 'How long is the CCNA 200-301 exam?', back: '120 minutes.' },
   { id: `${ID}-f3`, lessonId: ID, domain: 'D1', category: 'concept', front: 'Question types?', back: 'Multiple choice, drag-and-drop and performance-based.' },
   { id: `${ID}-f4`, lessonId: ID, domain: 'D1', category: 'concept', front: 'What to do the day before?', back: 'Light review and sleep; no new topics.' },
-  { id: `${ID}-f5`, lessonId: ID, domain: 'D1', category: 'concept', front: 'Last date to test v1.1 (per Cisco)?', back: '2 February 2027; verify on the official site.' },
+  { id: `${ID}-f5`, lessonId: ID, domain: 'D1', category: 'concept', front: 'First date to test v2.0 (per Cisco)?', back: '3 February 2027; verify on the official site.' },
   { id: `${ID}-f6`, lessonId: ID, domain: 'D1', category: 'concept', front: 'Technique for unsure multiple choice?', back: 'Eliminate wrong choices, pick the best and move on.' },
 ];
 

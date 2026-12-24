@@ -1,3 +1,4 @@
+/** D6 appears only in lesson files written for v1.1; data/v2map moves it to a v2.0 section on load. */
 export type DomainId = 'D1' | 'D2' | 'D3' | 'D4' | 'D5' | 'D6';
 export type Difficulty = 'beginner' | 'intermediate' | 'exam';
 
@@ -6,7 +7,7 @@ export interface Domain {
   /** Cisco's numbering, e.g. "1.0". */
   number: string;
   name: string;
-  /** Approximate exam weight, percent (from the 200-301 v1.1 blueprint). */
+  /** Approximate exam weight, percent (from the 200-301 v2.0 blueprint). */
   weight: number;
 }
 
@@ -139,7 +140,7 @@ export interface Lesson {
   estimatedMinutes: number;
   difficulty: Difficulty;
   keywords: string[];
-  /** Cisco 200-301 v1.1 objective codes, e.g. "1.13". Foundational lessons list the closest objectives. */
+  /** Cisco 200-301 v2.0 objective codes after load (older lesson files are written with v1.1 codes; see data/v2map). */
   examObjectives: string[];
   sections: Section[];
 }

@@ -2,6 +2,8 @@ import type { Flashcard, Lab, Lesson, ModuleOutline, Question } from '../types';
 import { CURRICULUM, allModules } from './curriculum';
 import { applyTaglish } from './taglish';
 import { applyRemember } from './remember';
+import { applyV2 } from './v2map';
+import { V2_BUNDLES } from './v2lessons';
 import * as whatIsANetwork from './lessons/what-is-a-network';
 import * as networkDevices from './lessons/network-devices';
 import * as lanVsWan from './lessons/lan-vs-wan';
@@ -125,6 +127,7 @@ const BUNDLES: LessonBundle[] = [
   networkArchitectures, networkComponentsDeepDive, deviceManagementAccess,
   longestPrefixMatch, basicSwitchConfig, troubleshootingMethod, troubleshootingScenarios,
   packetTracerBootcamp, vlanLab, capstonePacificTech, examReadiness,
+  ...V2_BUNDLES,
 ];
 
 const ALL_QUESTIONS = BUNDLES.flatMap((b) => b.questions);
@@ -133,6 +136,8 @@ for (const b of BUNDLES) {
   applyTaglish(b.lesson, ALL_QUESTIONS, ALL_CARDS, b.lab);
   applyRemember(b.lesson);
 }
+// The new lessons are already tagged with v2.0 codes; everything older is re-tagged.
+for (const b of BUNDLES) if (!(V2_BUNDLES as LessonBundle[]).includes(b)) applyV2(b.lesson, b.questions, b.flashcards);
 
 const byId = new Map(BUNDLES.map((b) => [b.lesson.id, b.lesson]));
 
